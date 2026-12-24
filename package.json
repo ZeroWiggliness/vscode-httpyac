@@ -1555,7 +1555,7 @@
     "lockfile-lint": "^5.1.1",
     "prettier": "^3.10.3",
     "type-fest": "^6.0.3",
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@platformatic/kafka": "^2.21.0",
